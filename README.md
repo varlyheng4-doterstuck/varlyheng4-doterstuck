@@ -22,4 +22,4 @@ I created this repository to show visible evidence of what I am learning and pra
 
 ## Contact
 
-* Gmail: [varlyheng4@gmail.com](mailto:varlyheng4@gmail.com)
+https://www.linkedin.com/in/var-l-523170457/
