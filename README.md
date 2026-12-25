@@ -8,11 +8,9 @@ I created this repository to show visible evidence of what I am learning and pra
 
 ## What I Learned
 
-Based on my coursework, here is what I learned about building a professional portfolio and using AI and research tools responsibly:
-
 * GitHub Portfolios & Markdown: Showing real evidence of skills using public repositories, meaningful commits, and a complete 5-part README.md (title, about me, what I learned, tools used, and professional contact).
 * Online Safety & Professionalism: Treating public repositories as visible to the world—never uploading passwords, API keys, tokens, ID-card details, phone numbers, bank details, home addresses, or private photos—and avoiding false claims.
-* Responsible AI Use (*"AI can draft; you make it true"*): Using AI to plan study time, summarize non-private notes, or create drafts, while always checking facts, removing unverified claims, and rewriting in my own words.
+* Responsible AI Use: Using AI to plan study time, summarize non-private notes, or create drafts, while always checking facts, removing unverified claims, and rewriting in my own words.
 * Reference Management & Note-Taking: Organizing project sources in collections, evaluating sources with the CRAAP test, writing notes in my own words to avoid patchwriting, and inserting citations and bibliographies.
 
 ## Tools I Used
